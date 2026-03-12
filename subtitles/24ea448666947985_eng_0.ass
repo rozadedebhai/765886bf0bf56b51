@@ -1,0 +1,399 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.42,0:00:05.22,Default,,0,0,0,,(infant laughing)
+Dialogue: 0,0:00:10.26,0:00:13.26,Default,,0,0,0,,(crickets chirping)
+Dialogue: 0,0:00:15.14,0:00:16.70,Default,,0,0,0,,- The ghosts are here, bro.
+Dialogue: 0,0:00:17.94,0:00:20.22,Default,,0,0,0,,(engine revving)
+Dialogue: 0,0:00:20.22,0:00:21.54,Default,,0,0,0,,(intense techno music)
+Dialogue: 0,0:00:21.54,0:00:24.14,Default,,0,0,0,,(all cheering)
+Dialogue: 0,0:00:26.42,0:00:29.26,Default,,0,0,0,,(engines revving)
+Dialogue: 0,0:00:31.66,0:00:34.58,Default,,0,0,0,,(tires screeching)
+Dialogue: 0,0:00:37.74,0:00:39.66,Default,,0,0,0,,- Oi, move aside!
+Dialogue: 0,0:00:39.66,0:00:40.82,Default,,0,0,0,,(laughing)
+Dialogue: 0,0:00:40.82,0:00:43.98,Default,,0,0,0,,Wonder what the loot's like this time.
+Dialogue: 0,0:00:47.74,0:00:49.90,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:00:57.54,0:00:59.02,Default,,0,0,0,,(grunting)
+Dialogue: 0,0:00:59.02,0:01:00.74,Default,,0,0,0,,- What are we stealing, bro?
+Dialogue: 0,0:01:00.74,0:01:03.26,Default,,0,0,0,,- I dunno, but if it's C-Tech,
+Dialogue: 0,0:01:04.14,0:01:05.46,Default,,0,0,0,,it must be good!
+Dialogue: 0,0:01:06.78,0:01:07.98,Default,,0,0,0,,- [Bakar] Stop!
+Dialogue: 0,0:01:07.98,0:01:09.62,Default,,0,0,0,,- [Komeng] Who would dare to?
+Dialogue: 0,0:01:09.62,0:01:10.46,Default,,0,0,0,,Get them!
+Dialogue: 0,0:01:16.50,0:01:18.58,Default,,0,0,0,,(grunting)
+Dialogue: 0,0:01:18.58,0:01:20.58,Default,,0,0,0,,- He's getting away!
+Dialogue: 0,0:01:20.58,0:01:21.58,Default,,0,0,0,,- Ali, wait!
+Dialogue: 0,0:01:23.74,0:01:24.82,Default,,0,0,0,,- Pick up!
+Dialogue: 0,0:01:24.82,0:01:26.26,Default,,0,0,0,,It's our bedtime!
+Dialogue: 0,0:01:35.14,0:01:37.86,Default,,0,0,0,,(angry grunting)
+Dialogue: 0,0:01:40.94,0:01:42.58,Default,,0,0,0,,- You can't run!
+Dialogue: 0,0:01:42.58,0:01:44.78,Default,,0,0,0,,- It's you who should run.
+Dialogue: 0,0:01:50.26,0:01:51.58,Default,,0,0,0,,(laughing)
+Dialogue: 0,0:01:51.58,0:01:55.10,Default,,0,0,0,,(small explosion)
+Dialogue: 0,0:01:55.10,0:01:56.50,Default,,0,0,0,,- Don't just stand there.
+Dialogue: 0,0:01:56.50,0:01:57.30,Default,,0,0,0,,Fight!
+Dialogue: 0,0:02:15.94,0:02:16.74,Default,,0,0,0,,- [Fighter] Over there!
+Dialogue: 0,0:02:16.74,0:02:21.74,Default,,0,0,0,,Quick! Quick!
+Dialogue: 0,0:02:25.30,0:02:27.46,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:02:29.98,0:02:30.82,Default,,0,0,0,,- Ha!
+Dialogue: 0,0:02:34.74,0:02:35.90,Default,,0,0,0,,Hm!
+Dialogue: 0,0:02:35.90,0:02:36.74,Default,,0,0,0,,Cool!
+Dialogue: 0,0:02:38.58,0:02:39.42,Default,,0,0,0,,Hm?
+Dialogue: 0,0:02:41.02,0:02:41.86,Default,,0,0,0,,- [Komeng] Oi!
+Dialogue: 0,0:02:41.86,0:02:43.94,Default,,0,0,0,,You watch out!
+Dialogue: 0,0:02:43.94,0:02:46.70,Default,,0,0,0,,(engine revving)
+Dialogue: 0,0:02:48.38,0:02:49.30,Default,,0,0,0,,- You okay?
+Dialogue: 0,0:02:52.58,0:02:54.58,Default,,0,0,0,,- Ali! You okay?
+Dialogue: 0,0:02:54.58,0:02:56.74,Default,,0,0,0,,(gasping)
+Dialogue: 0,0:02:57.78,0:02:59.54,Default,,0,0,0,,What happened here?
+Dialogue: 0,0:02:59.54,0:03:00.38,Default,,0,0,0,,- Wow!
+Dialogue: 0,0:03:02.62,0:03:05.78,Default,,0,0,0,,(upbeat techno music)
+Dialogue: 0,0:03:31.46,0:03:34.22,Default,,0,0,0,,(birds chirping)
+Dialogue: 0,0:03:37.86,0:03:38.70,Default,,0,0,0,,- What's wrong?
+Dialogue: 0,0:03:38.70,0:03:40.78,Default,,0,0,0,,- The boss in this level is super tough.
+Dialogue: 0,0:03:40.78,0:03:42.42,Default,,0,0,0,,I've tried so many times,
+Dialogue: 0,0:03:42.42,0:03:44.18,Default,,0,0,0,,but I can't get past.
+Dialogue: 0,0:03:44.18,0:03:44.98,Default,,0,0,0,,- Let me try.
+Dialogue: 0,0:03:46.02,0:03:47.14,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:03:47.14,0:03:48.82,Default,,0,0,0,,- [Alicia] Ahem.
+Dialogue: 0,0:03:48.82,0:03:50.14,Default,,0,0,0,,Hm.
+Dialogue: 0,0:03:50.14,0:03:50.98,Default,,0,0,0,,- What?
+Dialogue: 0,0:03:52.78,0:03:55.02,Default,,0,0,0,,- Littering within the school.
+Dialogue: 0,0:03:58.10,0:04:00.10,Default,,0,0,0,,- Clean the toilet?!
+Dialogue: 0,0:04:00.10,0:04:02.06,Default,,0,0,0,,I can just pick it up, you know?
+Dialogue: 0,0:04:02.06,0:04:04.34,Default,,0,0,0,,- Without a punishment,\Nyou wouldn't learn.
+Dialogue: 0,0:04:08.06,0:04:09.82,Default,,0,0,0,,- Oh, one more thing,
+Dialogue: 0,0:04:10.82,0:04:12.94,Default,,0,0,0,,you're late for class.
+Dialogue: 0,0:04:12.94,0:04:15.70,Default,,0,0,0,,(angry growling)
+Dialogue: 0,0:04:17.74,0:04:22.74,Default,,0,0,0,,- Open your textbooks\Nand read pages 43 to 46.
+Dialogue: 0,0:04:23.02,0:04:24.98,Default,,0,0,0,,If you don't understand, ask.
+Dialogue: 0,0:04:26.02,0:04:26.90,Default,,0,0,0,,And now-
+Dialogue: 0,0:04:26.90,0:04:29.54,Default,,0,0,0,,(loud whipping)
+Dialogue: 0,0:04:37.10,0:04:38.34,Default,,0,0,0,,- [Teacher] Very well, after this,
+Dialogue: 0,0:04:38.34,0:04:39.94,Default,,0,0,0,,I want you all to-
+Dialogue: 0,0:04:39.94,0:04:42.26,Default,,0,0,0,,(gasping)
+Dialogue: 0,0:04:42.26,0:04:43.74,Default,,0,0,0,,- Who threw that?!
+Dialogue: 0,0:04:48.10,0:04:49.26,Default,,0,0,0,,- [Teacher] Yes, Alicia?
+Dialogue: 0,0:04:49.26,0:04:51.34,Default,,0,0,0,,- Ali threw it, teacher.
+Dialogue: 0,0:04:51.34,0:04:53.26,Default,,0,0,0,,- I'm sorry, teacher.
+Dialogue: 0,0:04:53.26,0:04:54.10,Default,,0,0,0,,- Ali!
+Dialogue: 0,0:04:56.30,0:04:59.22,Default,,0,0,0,,(scared screaming)
+Dialogue: 0,0:05:02.74,0:05:04.90,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:05:07.50,0:05:09.58,Default,,0,0,0,,- Teacher! I need to go to the toilet!
+Dialogue: 0,0:05:10.90,0:05:11.74,Default,,0,0,0,,- Hm?
+Dialogue: 0,0:05:14.50,0:05:16.06,Default,,0,0,0,,All right, quickly.
+Dialogue: 0,0:05:21.34,0:05:23.66,Default,,0,0,0,,(whistling)
+Dialogue: 0,0:05:26.94,0:05:29.10,Default,,0,0,0,,(panting)
+Dialogue: 0,0:05:33.74,0:05:35.30,Default,,0,0,0,,(scared screaming)
+Dialogue: 0,0:05:35.30,0:05:36.14,Default,,0,0,0,,- Shh!
+Dialogue: 0,0:05:38.70,0:05:39.78,Default,,0,0,0,,- Why are you following me?
+Dialogue: 0,0:05:39.78,0:05:40.90,Default,,0,0,0,,- The truth is
+Dialogue: 0,0:05:40.90,0:05:42.06,Default,,0,0,0,,(giggling)
+Dialogue: 0,0:05:42.06,0:05:44.54,Default,,0,0,0,,I wanted to hand you this.
+Dialogue: 0,0:05:44.54,0:05:45.82,Default,,0,0,0,,- What's this?
+Dialogue: 0,0:05:45.82,0:05:47.74,Default,,0,0,0,,(giggling)
+Dialogue: 0,0:05:47.74,0:05:49.62,Default,,0,0,0,,You didn't have to.
+Dialogue: 0,0:05:49.62,0:05:51.82,Default,,0,0,0,,"To my dearest Victor-"
+Dialogue: 0,0:05:51.82,0:05:52.62,Default,,0,0,0,,Victor?!
+Dialogue: 0,0:05:52.62,0:05:53.58,Default,,0,0,0,,(giggling)
+Dialogue: 0,0:05:53.58,0:05:55.62,Default,,0,0,0,,- Could you give it to him?
+Dialogue: 0,0:05:55.62,0:05:57.26,Default,,0,0,0,,- Uh, okay.
+Dialogue: 0,0:06:06.62,0:06:08.26,Default,,0,0,0,,- [Alicia] Ahem.
+Dialogue: 0,0:06:08.26,0:06:09.34,Default,,0,0,0,,- Alicia?!
+Dialogue: 0,0:06:09.34,0:06:10.82,Default,,0,0,0,,- [Librarian] Sh! Be quiet!
+Dialogue: 0,0:06:10.82,0:06:13.06,Default,,0,0,0,,- What are you doing here?
+Dialogue: 0,0:06:13.06,0:06:15.42,Default,,0,0,0,,- I'm looking for...
+Dialogue: 0,0:06:15.42,0:06:16.70,Default,,0,0,0,,Oh no! Wait!
+Dialogue: 0,0:06:16.70,0:06:18.46,Default,,0,0,0,,Please! Don't tell anyone!
+Dialogue: 0,0:06:18.46,0:06:19.30,Default,,0,0,0,,I...
+Dialogue: 0,0:06:23.38,0:06:24.78,Default,,0,0,0,,(sighing)
+Dialogue: 0,0:06:24.78,0:06:26.98,Default,,0,0,0,,Alicia, I'm actually working with
+Dialogue: 0,0:06:26.98,0:06:29.34,Default,,0,0,0,,a secret agency that defends the city-
+Dialogue: 0,0:06:29.34,0:06:30.30,Default,,0,0,0,,- You're with MATA.
+Dialogue: 0,0:06:31.18,0:06:32.54,Default,,0,0,0,,- How did you know?
+Dialogue: 0,0:06:34.26,0:06:35.18,Default,,0,0,0,,(gasping)
+Dialogue: 0,0:06:35.18,0:06:36.50,Default,,0,0,0,,- [Librarian] Shh!
+Dialogue: 0,0:06:36.50,0:06:38.10,Default,,0,0,0,,- You're a MATA agent too?!
+Dialogue: 0,0:06:38.10,0:06:41.30,Default,,0,0,0,,- Is MATA so desperate that\Nthey recruited even you?
+Dialogue: 0,0:06:41.30,0:06:42.62,Default,,0,0,0,,- Whatever!
+Dialogue: 0,0:06:42.62,0:06:44.98,Default,,0,0,0,,Anyway, I'm on a mission now.
+Dialogue: 0,0:06:44.98,0:06:46.74,Default,,0,0,0,,- You? On a mission?
+Dialogue: 0,0:06:46.74,0:06:47.70,Default,,0,0,0,,- Of course.
+Dialogue: 0,0:06:47.70,0:06:49.78,Default,,0,0,0,,Just yesterday, I beat up ten-
+Dialogue: 0,0:06:49.78,0:06:51.26,Default,,0,0,0,,no, 20 people!
+Dialogue: 0,0:06:51.26,0:06:52.14,Default,,0,0,0,,It's easy!
+Dialogue: 0,0:06:52.14,0:06:52.98,Default,,0,0,0,,- Last night?
+Dialogue: 0,0:06:52.98,0:06:53.90,Default,,0,0,0,,- I haven't finished!
+Dialogue: 0,0:07:02.30,0:07:03.62,Default,,0,0,0,,- You're that agent!
+Dialogue: 0,0:07:03.62,0:07:05.38,Default,,0,0,0,,- "That agent"?
+Dialogue: 0,0:07:05.38,0:07:06.74,Default,,0,0,0,,(gasping)
+Dialogue: 0,0:07:06.74,0:07:07.58,Default,,0,0,0,,- Shh!
+Dialogue: 0,0:07:09.06,0:07:11.66,Default,,0,0,0,,This is the last warning!
+Dialogue: 0,0:07:11.66,0:07:12.94,Default,,0,0,0,,- You're the masked girl?
+Dialogue: 0,0:07:13.86,0:07:16.02,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:07:19.10,0:07:21.34,Default,,0,0,0,,(thudding)
+Dialogue: 0,0:07:24.34,0:07:26.58,Default,,0,0,0,,(growling)
+Dialogue: 0,0:07:31.94,0:07:33.74,Default,,0,0,0,,- You are late!
+Dialogue: 0,0:07:33.74,0:07:35.82,Default,,0,0,0,,- The general doesn't like tardiness.
+Dialogue: 0,0:07:38.22,0:07:39.06,Default,,0,0,0,,- [General] Komeng.
+Dialogue: 0,0:07:39.06,0:07:40.94,Default,,0,0,0,,The right-hand man to Brother Bear.
+Dialogue: 0,0:07:40.94,0:07:42.82,Default,,0,0,0,,He has conducted robberies of
+Dialogue: 0,0:07:42.82,0:07:45.10,Default,,0,0,0,,many new inventions in the city.
+Dialogue: 0,0:07:45.10,0:07:46.38,Default,,0,0,0,,- Brother Bear?
+Dialogue: 0,0:07:46.38,0:07:48.78,Default,,0,0,0,,- Cyberaya's number 1 gangster.
+Dialogue: 0,0:07:48.78,0:07:51.30,Default,,0,0,0,,- [General] C-Tech will be\Ntransporting their package
+Dialogue: 0,0:07:51.30,0:07:53.34,Default,,0,0,0,,to a more secure location.
+Dialogue: 0,0:07:53.34,0:07:55.62,Default,,0,0,0,,Once there, Komeng will not be able
+Dialogue: 0,0:07:55.62,0:07:57.70,Default,,0,0,0,,to access the package anymore.
+Dialogue: 0,0:07:57.70,0:08:00.86,Default,,0,0,0,,So, it's possible that he will\Ntry to hijack the shipment.
+Dialogue: 0,0:08:00.86,0:08:02.70,Default,,0,0,0,,- What's in there that's so important?
+Dialogue: 0,0:08:02.70,0:08:04.90,Default,,0,0,0,,- It's a shipment of\Nhighly advanced drones
+Dialogue: 0,0:08:04.90,0:08:07.62,Default,,0,0,0,,that can be remodeled\Nusing mechanical gloves.
+Dialogue: 0,0:08:07.62,0:08:10.62,Default,,0,0,0,,- It is a new form of high tech weaponry.
+Dialogue: 0,0:08:10.62,0:08:12.34,Default,,0,0,0,,There'll be a big problem if they
+Dialogue: 0,0:08:12.34,0:08:13.86,Default,,0,0,0,,fall into the wrong hands.
+Dialogue: 0,0:08:13.86,0:08:16.22,Default,,0,0,0,,Ali, use Iris for surveillance.
+Dialogue: 0,0:08:16.22,0:08:19.22,Default,,0,0,0,,Agent Bakar, you're assigned\Nto the security detail.
+Dialogue: 0,0:08:19.22,0:08:22.22,Default,,0,0,0,,Make sure the transport of\Nthe package goes smoothly.
+Dialogue: 0,0:08:22.22,0:08:23.14,Default,,0,0,0,,- Oh, man.
+Dialogue: 0,0:08:23.14,0:08:24.86,Default,,0,0,0,,Not surveillance again.
+Dialogue: 0,0:08:25.98,0:08:27.02,Default,,0,0,0,,(nervous laughing)
+Dialogue: 0,0:08:27.02,0:08:28.18,Default,,0,0,0,,- And that is your brief.
+Dialogue: 0,0:08:28.18,0:08:29.46,Default,,0,0,0,,Act at once.
+Dialogue: 0,0:08:29.46,0:08:31.22,Default,,0,0,0,,- [Alicia] Um. General.
+Dialogue: 0,0:08:31.22,0:08:32.46,Default,,0,0,0,,What about me?
+Dialogue: 0,0:08:32.46,0:08:35.02,Default,,0,0,0,,- Alicia, what are you trying to say?
+Dialogue: 0,0:08:35.02,0:08:37.02,Default,,0,0,0,,- Maybe Alicia can tag along
+Dialogue: 0,0:08:37.02,0:08:38.82,Default,,0,0,0,,and gain experience on the mission.
+Dialogue: 0,0:08:38.82,0:08:39.82,Default,,0,0,0,,- Mission?!
+Dialogue: 0,0:08:39.82,0:08:41.10,Default,,0,0,0,,She's a little kid!
+Dialogue: 0,0:08:41.10,0:08:42.62,Default,,0,0,0,,How can she go on a mission?
+Dialogue: 0,0:08:42.62,0:08:43.46,Default,,0,0,0,,- Little kid?!
+Dialogue: 0,0:08:43.46,0:08:46.06,Default,,0,0,0,,But Ali and I are the same age!
+Dialogue: 0,0:08:46.06,0:08:47.58,Default,,0,0,0,,- I'm three months older.
+Dialogue: 0,0:08:51.26,0:08:53.46,Default,,0,0,0,,- Alicia, you cannot go.
+Dialogue: 0,0:08:53.46,0:08:54.54,Default,,0,0,0,,- Why not?
+Dialogue: 0,0:08:54.54,0:08:56.54,Default,,0,0,0,,Aren't I more qualified than Ali?
+Dialogue: 0,0:08:56.54,0:08:59.10,Default,,0,0,0,,He's only on the mission\Nbecause he's got Iris.
+Dialogue: 0,0:08:59.10,0:09:00.90,Default,,0,0,0,,But I have been training\Nmy whole life, papa!
+Dialogue: 0,0:09:00.90,0:09:01.74,Default,,0,0,0,,- Enough!
+Dialogue: 0,0:09:01.74,0:09:04.22,Default,,0,0,0,,(echoing)
+Dialogue: 0,0:09:04.22,0:09:05.06,Default,,0,0,0,,- "Papa"?
+Dialogue: 0,0:09:08.30,0:09:10.58,Default,,0,0,0,,- All right, General.
+Dialogue: 0,0:09:10.58,0:09:13.38,Default,,0,0,0,,- I've had enough of\Ninexperienced children
+Dialogue: 0,0:09:13.38,0:09:14.50,Default,,0,0,0,,meddling in our missions.
+Dialogue: 0,0:09:14.50,0:09:17.46,Default,,0,0,0,,What more with that masked menace around.
+Dialogue: 0,0:09:18.42,0:09:19.26,Default,,0,0,0,,- [Agent] General, we have an update-
+Dialogue: 0,0:09:19.26,0:09:21.02,Default,,0,0,0,,- That mystery fighter who's been
+Dialogue: 0,0:09:21.02,0:09:23.22,Default,,0,0,0,,helping out with our missions.
+Dialogue: 0,0:09:23.22,0:09:25.78,Default,,0,0,0,,- Hey! Why are you two clowns still here?
+Dialogue: 0,0:09:25.78,0:09:27.14,Default,,0,0,0,,Act immediately!
+Dialogue: 0,0:09:30.62,0:09:33.38,Default,,0,0,0,,(sirens wailing)
+Dialogue: 0,0:09:35.06,0:09:37.34,Default,,0,0,0,,(cheering)
+Dialogue: 0,0:09:45.26,0:09:47.54,Default,,0,0,0,,(laughing)
+Dialogue: 0,0:09:56.26,0:09:58.90,Default,,0,0,0,,(rapid gunfire)
+Dialogue: 0,0:10:28.82,0:10:30.10,Default,,0,0,0,,- Just take the shipment.
+Dialogue: 0,0:10:30.10,0:10:31.78,Default,,0,0,0,,Abandon the truck.
+Dialogue: 0,0:10:31.78,0:10:34.86,Default,,0,0,0,,- Why? This truck looks dope.
+Dialogue: 0,0:10:34.86,0:10:36.46,Default,,0,0,0,,- They can track this truck down.
+Dialogue: 0,0:10:36.46,0:10:37.58,Default,,0,0,0,,- [Bakar] That's right!
+Dialogue: 0,0:10:38.86,0:10:39.90,Default,,0,0,0,,(growling)
+Dialogue: 0,0:10:39.90,0:10:41.06,Default,,0,0,0,,- These three again!
+Dialogue: 0,0:10:42.18,0:10:43.34,Default,,0,0,0,,- "Three"?
+Dialogue: 0,0:10:43.34,0:10:45.30,Default,,0,0,0,,- Hey! The masked menace.
+Dialogue: 0,0:10:48.82,0:10:50.34,Default,,0,0,0,,- Alicia?!
+Dialogue: 0,0:10:50.34,0:10:51.18,Default,,0,0,0,,- You again?
+Dialogue: 0,0:10:51.18,0:10:53.02,Default,,0,0,0,,Didn't your dad forbid you from coming?
+Dialogue: 0,0:10:53.02,0:10:55.18,Default,,0,0,0,,- Alicia, if the general finds out,
+Dialogue: 0,0:10:55.18,0:10:56.42,Default,,0,0,0,,he'll blow his thumb!
+Dialogue: 0,0:10:56.42,0:10:57.26,Default,,0,0,0,,- Let him find out.
+Dialogue: 0,0:10:57.26,0:11:01.38,Default,,0,0,0,,Even without Iris, I'm\Nmore qualified than Ali.
+Dialogue: 0,0:11:01.38,0:11:02.62,Default,,0,0,0,,- Alicia, wait!
+Dialogue: 0,0:11:07.62,0:11:08.54,Default,,0,0,0,,- Get them!
+Dialogue: 0,0:11:10.42,0:11:11.26,Default,,0,0,0,,- Hiya!
+Dialogue: 0,0:11:12.14,0:11:14.30,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:11:16.50,0:11:18.22,Default,,0,0,0,,- Hey! Watch it!
+Dialogue: 0,0:11:18.22,0:11:19.74,Default,,0,0,0,,- Stay out of my way, then.
+Dialogue: 0,0:11:20.58,0:11:23.90,Default,,0,0,0,,(grunting and thudding)
+Dialogue: 0,0:11:28.70,0:11:30.78,Default,,0,0,0,,- Hey, that one was mine.
+Dialogue: 0,0:11:32.62,0:11:33.62,Default,,0,0,0,,- One of yours too?
+Dialogue: 0,0:11:34.82,0:11:36.82,Default,,0,0,0,,- I'll trash you with this yo-yo!
+Dialogue: 0,0:11:36.82,0:11:37.66,Default,,0,0,0,,- Go ahead.
+Dialogue: 0,0:11:37.66,0:11:38.78,Default,,0,0,0,,You think I'm scared?
+Dialogue: 0,0:11:38.78,0:11:39.82,Default,,0,0,0,,- Focus!
+Dialogue: 0,0:11:39.82,0:11:40.66,Default,,0,0,0,,Stop arguing.
+Dialogue: 0,0:11:40.66,0:11:42.86,Default,,0,0,0,,- Hey, I'm not scared either.
+Dialogue: 0,0:11:42.86,0:11:44.70,Default,,0,0,0,,- Ooh, not scared, eh?
+Dialogue: 0,0:11:46.98,0:11:49.82,Default,,0,0,0,,- They're fighting amongst themselves.
+Dialogue: 0,0:11:49.82,0:11:51.78,Default,,0,0,0,,Give me one of those.
+Dialogue: 0,0:11:51.78,0:11:53.26,Default,,0,0,0,,- [Robber] Careful, though.
+Dialogue: 0,0:11:53.26,0:11:54.66,Default,,0,0,0,,(evil laughing)
+Dialogue: 0,0:11:54.66,0:11:56.82,Default,,0,0,0,,Let's test this thing out.
+Dialogue: 0,0:12:03.38,0:12:04.22,Default,,0,0,0,,- Come on!
+Dialogue: 0,0:12:04.22,0:12:05.38,Default,,0,0,0,,- Ali! Alicia!
+Dialogue: 0,0:12:14.38,0:12:15.22,Default,,0,0,0,,- Uncle!
+Dialogue: 0,0:12:16.66,0:12:17.74,Default,,0,0,0,,- And, we're done!
+Dialogue: 0,0:12:17.74,0:12:18.58,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:12:18.58,0:12:20.06,Default,,0,0,0,,(tires peeling)
+Dialogue: 0,0:12:20.06,0:12:21.30,Default,,0,0,0,,- Uncle! Uncle!
+Dialogue: 0,0:12:23.70,0:12:24.54,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:12:28.50,0:12:30.74,Default,,0,0,0,,- He's now stable, General.
+Dialogue: 0,0:12:32.90,0:12:35.02,Default,,0,0,0,,- Your childish quarrel lead
+Dialogue: 0,0:12:35.02,0:12:37.34,Default,,0,0,0,,to the failure of this mission.
+Dialogue: 0,0:12:37.34,0:12:40.78,Default,,0,0,0,,A mission you were not\Nallowed to be a part of.
+Dialogue: 0,0:12:40.78,0:12:42.54,Default,,0,0,0,,You are suspended.
+Dialogue: 0,0:12:42.54,0:12:43.34,Default,,0,0,0,,- But, papa-
+Dialogue: 0,0:12:43.34,0:12:44.18,Default,,0,0,0,,- General.
+Dialogue: 0,0:12:44.18,0:12:47.02,Default,,0,0,0,,You were given a specific\Ninstruction, Alicia.
+Dialogue: 0,0:12:47.02,0:12:48.90,Default,,0,0,0,,But, because of your stubbornness,
+Dialogue: 0,0:12:48.90,0:12:51.34,Default,,0,0,0,,Bakar, he is now injured.
+Dialogue: 0,0:12:51.34,0:12:52.62,Default,,0,0,0,,- General, the truth is-
+Dialogue: 0,0:12:52.62,0:12:54.06,Default,,0,0,0,,- You're suspended too, boy.
+Dialogue: 0,0:12:54.06,0:12:57.82,Default,,0,0,0,,I do no need agents who\Ndisobey instructions.
+Dialogue: 0,0:12:57.82,0:12:59.10,Default,,0,0,0,,If both of you hadn't-
+Dialogue: 0,0:12:59.10,0:13:01.94,Default,,0,0,0,,(snoring)
+Dialogue: 0,0:13:01.94,0:13:03.54,Default,,0,0,0,,If both of you hadn't-
+Dialogue: 0,0:13:03.54,0:13:05.90,Default,,0,0,0,,(snoring)
+Dialogue: 0,0:13:05.90,0:13:07.10,Default,,0,0,0,,If both of you-
+Dialogue: 0,0:13:07.10,0:13:09.26,Default,,0,0,0,,(snoring)
+Dialogue: 0,0:13:14.06,0:13:15.02,Default,,0,0,0,,If both of you-
+Dialogue: 0,0:13:15.02,0:13:16.14,Default,,0,0,0,,(snoring)
+Dialogue: 0,0:13:16.14,0:13:17.94,Default,,0,0,0,,Enough! Get back to school!
+Dialogue: 0,0:13:18.90,0:13:20.94,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:13:20.94,0:13:22.74,Default,,0,0,0,,- Don't worry, he'll be all right.
+Dialogue: 0,0:13:28.02,0:13:30.26,Default,,0,0,0,,- [Victor] Hey Ali, what's up with you?
+Dialogue: 0,0:13:30.26,0:13:31.34,Default,,0,0,0,,- Nothing.
+Dialogue: 0,0:13:31.34,0:13:32.58,Default,,0,0,0,,- Is it Alicia?
+Dialogue: 0,0:13:32.58,0:13:34.54,Default,,0,0,0,,- Alicia? What about her?
+Dialogue: 0,0:13:34.54,0:13:35.38,Default,,0,0,0,,- Oh, I don't know.
+Dialogue: 0,0:13:35.38,0:13:37.22,Default,,0,0,0,,You make a weird face\Nevery time you see her.
+Dialogue: 0,0:13:37.22,0:13:38.26,Default,,0,0,0,,- What face?
+Dialogue: 0,0:13:39.26,0:13:41.38,Default,,0,0,0,,(growling)
+Dialogue: 0,0:13:41.38,0:13:43.22,Default,,0,0,0,,- That face.
+Dialogue: 0,0:13:43.22,0:13:44.62,Default,,0,0,0,,- All right, students.
+Dialogue: 0,0:13:44.62,0:13:47.10,Default,,0,0,0,,Find your own doubles partner.
+Dialogue: 0,0:13:49.22,0:13:50.06,Default,,0,0,0,,- Begin!
+Dialogue: 0,0:13:55.46,0:13:56.30,Default,,0,0,0,,- In!
+Dialogue: 0,0:13:57.30,0:13:59.54,Default,,0,0,0,,(growling)
+Dialogue: 0,0:14:01.30,0:14:03.54,Default,,0,0,0,,(giggling)
+Dialogue: 0,0:14:09.14,0:14:10.06,Default,,0,0,0,,- In again!
+Dialogue: 0,0:14:19.94,0:14:22.38,Default,,0,0,0,,(thudding)
+Dialogue: 0,0:14:22.38,0:14:26.22,Default,,0,0,0,,- [Teacher] Hey, Ali,\Ndo you know how to play?
+Dialogue: 0,0:14:27.14,0:14:29.18,Default,,0,0,0,,(giggling)
+Dialogue: 0,0:14:29.18,0:14:30.18,Default,,0,0,0,,- And again!
+Dialogue: 0,0:14:32.78,0:14:33.58,Default,,0,0,0,,- Here.
+Dialogue: 0,0:14:43.42,0:14:44.50,Default,,0,0,0,,- Lift me up!
+Dialogue: 0,0:14:58.62,0:15:00.58,Default,,0,0,0,,(angry muttering)
+Dialogue: 0,0:15:00.58,0:15:02.82,Default,,0,0,0,,(giggling)
+Dialogue: 0,0:15:04.86,0:15:07.02,Default,,0,0,0,,(beeping)
+Dialogue: 0,0:15:12.70,0:15:15.06,Default,,0,0,0,,(screaming)
+Dialogue: 0,0:15:16.74,0:15:18.14,Default,,0,0,0,,(evil laughing)
+Dialogue: 0,0:15:18.14,0:15:21.62,Default,,0,0,0,,- There's nobody to stop us now.
+Dialogue: 0,0:15:21.62,0:15:23.06,Default,,0,0,0,,Come on, bros.
+Dialogue: 0,0:15:23.06,0:15:25.06,Default,,0,0,0,,Let's clean out this joint!
+Dialogue: 0,0:15:25.06,0:15:27.30,Default,,0,0,0,,(cheering)
+Dialogue: 0,0:15:29.50,0:15:30.58,Default,,0,0,0,,- Gotcha good there.
+Dialogue: 0,0:15:30.58,0:15:32.30,Default,,0,0,0,,- What are you doing here?
+Dialogue: 0,0:15:32.30,0:15:33.90,Default,,0,0,0,,- This was my mission.
+Dialogue: 0,0:15:33.90,0:15:35.98,Default,,0,0,0,,How did you know these guys would be here?
+Dialogue: 0,0:15:35.98,0:15:37.06,Default,,0,0,0,,- I tracked them.
+Dialogue: 0,0:15:37.90,0:15:38.74,Default,,0,0,0,,- Huh?
+Dialogue: 0,0:15:39.82,0:15:41.70,Default,,0,0,0,,- I hacked into the police network
+Dialogue: 0,0:15:41.70,0:15:43.62,Default,,0,0,0,,linked to my phone, and got an alert
+Dialogue: 0,0:15:43.62,0:15:46.42,Default,,0,0,0,,when the bank security system was hacked.
+Dialogue: 0,0:15:46.42,0:15:47.50,Default,,0,0,0,,- I did that too.
+Dialogue: 0,0:15:47.50,0:15:49.74,Default,,0,0,0,,- Liar. You just followed me, right?
+Dialogue: 0,0:15:49.74,0:15:51.98,Default,,0,0,0,,Listen up, just don't get in my way
+Dialogue: 0,0:15:51.98,0:15:53.10,Default,,0,0,0,,and we are okay.
+Dialogue: 0,0:15:53.10,0:15:53.98,Default,,0,0,0,,- No, no, no, no.
+Dialogue: 0,0:15:53.98,0:15:54.78,Default,,0,0,0,,You don't get in my way-
+Dialogue: 0,0:15:54.78,0:15:55.82,Default,,0,0,0,,- [Komeng] Ahem.
+Dialogue: 0,0:15:55.82,0:15:57.38,Default,,0,0,0,,(laughing)
+Dialogue: 0,0:15:57.38,0:16:00.26,Default,,0,0,0,,- This is all your fault.
+Dialogue: 0,0:16:00.26,0:16:02.94,Default,,0,0,0,,(rapid gunfire)
+Dialogue: 0,0:16:07.02,0:16:09.34,Default,,0,0,0,,(screaming)
+Dialogue: 0,0:16:18.98,0:16:20.46,Default,,0,0,0,,(cackling)
+Dialogue: 0,0:16:20.46,0:16:22.26,Default,,0,0,0,,- Just give up.
+Dialogue: 0,0:16:22.26,0:16:23.62,Default,,0,0,0,,- All cleared, bro.
+Dialogue: 0,0:16:23.62,0:16:24.62,Default,,0,0,0,,Let's get our of here.
+Dialogue: 0,0:16:24.62,0:16:25.46,Default,,0,0,0,,- Hang on.
+Dialogue: 0,0:16:25.46,0:16:27.06,Default,,0,0,0,,Let's have some fun.
+Dialogue: 0,0:16:28.58,0:16:30.94,Default,,0,0,0,,(screaming)
+Dialogue: 0,0:16:36.74,0:16:39.02,Default,,0,0,0,,(coughing)
+Dialogue: 0,0:16:39.02,0:16:40.38,Default,,0,0,0,,- This has gone wrong.
+Dialogue: 0,0:16:40.38,0:16:41.82,Default,,0,0,0,,We need to have a plan.
+Dialogue: 0,0:16:41.82,0:16:43.26,Default,,0,0,0,,- "We"?!
+Dialogue: 0,0:16:43.26,0:16:44.70,Default,,0,0,0,,You sit here quietly,
+Dialogue: 0,0:16:44.70,0:16:46.38,Default,,0,0,0,,let me handle this.
+Dialogue: 0,0:16:46.38,0:16:47.22,Default,,0,0,0,,(blasting)
+Dialogue: 0,0:16:47.22,0:16:49.18,Default,,0,0,0,,- [Ali] Oh, no!
+Dialogue: 0,0:16:49.18,0:16:51.10,Default,,0,0,0,,Okay. What's our plan?
+Dialogue: 0,0:16:51.10,0:16:52.50,Default,,0,0,0,,- Forget about the drones.
+Dialogue: 0,0:16:52.50,0:16:54.66,Default,,0,0,0,,We need to beat Komeng and his men.
+Dialogue: 0,0:16:54.66,0:16:56.54,Default,,0,0,0,,- [Ali] How are we supposed to beat them?
+Dialogue: 0,0:16:56.54,0:16:58.10,Default,,0,0,0,,We can't even get close.
+Dialogue: 0,0:16:58.10,0:17:00.62,Default,,0,0,0,,- I don't need to get close.
+Dialogue: 0,0:17:00.62,0:17:02.02,Default,,0,0,0,,- Ha! Over there!
+Dialogue: 0,0:17:28.18,0:17:29.02,Default,,0,0,0,,- Ali!
+Dialogue: 0,0:17:45.34,0:17:46.18,Default,,0,0,0,,- Cool!
+Dialogue: 0,0:18:01.02,0:18:02.22,Default,,0,0,0,,(laughing)
+Dialogue: 0,0:18:02.22,0:18:04.62,Default,,0,0,0,,- Where do you think you're going?
+Dialogue: 0,0:18:04.62,0:18:06.94,Default,,0,0,0,,(screaming)
+Dialogue: 0,0:18:11.62,0:18:13.02,Default,,0,0,0,,- You kids again!
+Dialogue: 0,0:18:20.38,0:18:23.30,Default,,0,0,0,,(tires screeching)
+Dialogue: 0,0:18:25.18,0:18:27.18,Default,,0,0,0,,- Let's get out of here!
+Dialogue: 0,0:18:32.62,0:18:35.14,Default,,0,0,0,,- I give the orders, you follow.
+Dialogue: 0,0:18:35.14,0:18:36.38,Default,,0,0,0,,It's that simple.
+Dialogue: 0,0:18:36.38,0:18:39.18,Default,,0,0,0,,But, why is it that the both\Nof you still don't understand?
+Dialogue: 0,0:18:39.18,0:18:40.02,Default,,0,0,0,,- But, pa-
+Dialogue: 0,0:18:40.02,0:18:40.86,Default,,0,0,0,,General-
+Dialogue: 0,0:18:40.86,0:18:41.78,Default,,0,0,0,,- No more "buts."
+Dialogue: 0,0:18:41.78,0:18:44.98,Default,,0,0,0,,I am fed up with your excuses, Alicia.
+Dialogue: 0,0:18:44.98,0:18:46.22,Default,,0,0,0,,- [Ali] General?
+Dialogue: 0,0:18:46.22,0:18:47.06,Default,,0,0,0,,- What?
+Dialogue: 0,0:18:47.06,0:18:48.14,Default,,0,0,0,,- It's not Alicia's fault.
+Dialogue: 0,0:18:48.14,0:18:49.54,Default,,0,0,0,,I'm the one responsible.
+Dialogue: 0,0:18:49.54,0:18:50.66,Default,,0,0,0,,I tracked down the drones
+Dialogue: 0,0:18:50.66,0:18:52.74,Default,,0,0,0,,because I wanted to fix my screw-up.
+Dialogue: 0,0:18:52.74,0:18:54.42,Default,,0,0,0,,Alicia saw me sneaking off,
+Dialogue: 0,0:18:54.42,0:18:56.46,Default,,0,0,0,,so she tailed me to help out.
+Dialogue: 0,0:18:56.46,0:18:57.30,Default,,0,0,0,,- Hm.
+Dialogue: 0,0:18:58.98,0:19:02.90,Default,,0,0,0,,Next time, don't just\Ndo whatever you like.
+Dialogue: 0,0:19:02.90,0:19:06.02,Default,,0,0,0,,However, the both of you did accomplish
+Dialogue: 0,0:19:06.02,0:19:09.26,Default,,0,0,0,,this mission with great success.
+Dialogue: 0,0:19:09.26,0:19:11.34,Default,,0,0,0,,Alicia, well done.
+Dialogue: 0,0:19:15.50,0:19:16.94,Default,,0,0,0,,- Why did you cover for me?
+Dialogue: 0,0:19:16.94,0:19:19.26,Default,,0,0,0,,- You helped me when we were a the harbor.
+Dialogue: 0,0:19:19.26,0:19:20.18,Default,,0,0,0,,Whatever.
+Dialogue: 0,0:19:20.18,0:19:21.26,Default,,0,0,0,,Now we're even.
+Dialogue: 0,0:19:21.26,0:19:22.34,Default,,0,0,0,,- Even?
+Dialogue: 0,0:19:22.34,0:19:24.30,Default,,0,0,0,,I saved your miserable life,
+Dialogue: 0,0:19:24.30,0:19:26.34,Default,,0,0,0,,you just saved me from a scolding.
+Dialogue: 0,0:19:26.34,0:19:28.18,Default,,0,0,0,,You still owe me one.
+Dialogue: 0,0:19:28.18,0:19:29.22,Default,,0,0,0,,(grunting)
+Dialogue: 0,0:19:29.22,0:19:31.54,Default,,0,0,0,,Don't forget, you're still on toilet duty.
+Dialogue: 0,0:19:32.70,0:19:33.74,Default,,0,0,0,,- [Bakar] Ali!
+Dialogue: 0,0:19:33.74,0:19:34.82,Default,,0,0,0,,- Uncle!
+Dialogue: 0,0:19:34.82,0:19:35.62,Default,,0,0,0,,Uncle, you're okay!
+Dialogue: 0,0:19:35.62,0:19:37.18,Default,,0,0,0,,- Hey, of course I am.
+Dialogue: 0,0:19:37.18,0:19:39.02,Default,,0,0,0,,I'm a tough guy.
+Dialogue: 0,0:19:41.06,0:19:44.18,Default,,0,0,0,,- Ali, congratulations on\Ngetting back the C-Tech drones.
+Dialogue: 0,0:19:44.18,0:19:46.18,Default,,0,0,0,,- That so? Fantastic!
+Dialogue: 0,0:19:46.18,0:19:48.46,Default,,0,0,0,,You did that all by yourself?
+Dialogue: 0,0:19:48.46,0:19:50.14,Default,,0,0,0,,- With Alicia.
+Dialogue: 0,0:19:50.14,0:19:53.26,Default,,0,0,0,,- Oh! So the two of you made up, huh?
+Dialogue: 0,0:19:56.66,0:19:58.42,Default,,0,0,0,,- Hey, Ali, why so mad?
+Dialogue: 0,0:20:00.50,0:20:01.50,Default,,0,0,0,,- Ali, wait!
+Dialogue: 0,0:20:04.74,0:20:07.50,Default,,0,0,0,,(sinister music)
+Dialogue: 0,0:20:09.38,0:20:12.54,Default,,0,0,0,,(upbeat techno music)
